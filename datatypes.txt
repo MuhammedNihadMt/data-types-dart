@@ -1,0 +1,41 @@
+
+String
+---------
+  
+void main() {
+  
+String name = "Nihad";
+int age = 22;
+
+print("My name is $name and I am $age years old");
+  
+}
+
+Map
+------
+  
+  void main (){
+  Map<String, String> user = {
+  "name": "Nihad",
+  "city": "Malappuram"
+};
+  
+  print(user["name"]);
+  
+}
+
+List
+-------
+
+void main(){
+
+List<int> nums = [10, 20, 30];
+int sum = 0;
+
+for (int n in nums) {
+  sum += n;
+}
+
+print(sum);
+}
+  
